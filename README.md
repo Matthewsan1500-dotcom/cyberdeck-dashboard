@@ -52,10 +52,10 @@ The dashboard reads Linux system information from `/proc` and `/sys`. The temper
 
 ## Get the project from GitHub
 
-After the repository is published, copy its clone URL from the GitHub **Code** menu. Replace the example URL below with that URL.
+With Git installed, clone the repository and launch the dashboard.
 
 ```bash
-git clone https://github.com/YOURNAME/cyberdeck-dashboard.git
+git clone https://github.com/Matthewsan1500-dotcom/cyberdeck-dashboard.git
 cd cyberdeck-dashboard
 python3 dashboard.py
 ```
